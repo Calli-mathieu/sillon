@@ -25,7 +25,13 @@ Aucun compte d'IA n'est fourni : chacun branche **son propre** Claude.
 
 ## Démarrage rapide
 
-**1. Installer et lancer** (Node.js 22 ou plus récent)
+**1. Installer et lancer**
+
+Sur un Mac à puce Apple : **[téléchargez Sillon](https://github.com/Calli-mathieu/sillon/releases/latest)**, décompressez, puis glissez `Sillon.app` dans Applications.
+
+L'app n'est pas notarisée par Apple : macOS bloque donc le premier lancement. Ouvrez-la une fois, puis allez dans **Réglages Système → Confidentialité et sécurité** et cliquez sur **Ouvrir quand même** (anciens macOS : clic droit sur l'app → Ouvrir). C'est à faire une seule fois.
+
+Ou lancez depuis les sources, sur tout système (Node.js 22 ou plus récent) :
 
 ```bash
 git clone https://github.com/Calli-mathieu/sillon.git

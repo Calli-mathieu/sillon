@@ -25,7 +25,13 @@ No AI account is bundled. You plug in **your own** Claude.
 
 ## Quick start
 
-**1. Install and launch** (Node.js 22 or later)
+**1. Install and launch**
+
+On a Mac with Apple silicon: **[download Sillon](https://github.com/Calli-mathieu/sillon/releases/latest)**, unzip, and move `Sillon.app` to Applications.
+
+The app is not notarized by Apple, so macOS blocks the first launch. Open it once, then go to **System Settings → Privacy & Security** and click **Open Anyway** (older macOS: right-click the app → Open). This is needed only once.
+
+Or run from source, on any system (Node.js 22 or later):
 
 ```bash
 git clone https://github.com/Calli-mathieu/sillon.git

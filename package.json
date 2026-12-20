@@ -8,7 +8,7 @@
   "scripts": {
     "start": "electron .",
     "test": "node --test tests/*.test.js",
-    "package": "electron-packager . Sillon --platform=darwin --arch=arm64 --out=dist --overwrite --no-asar --extend-info=build/extend-info.plist --ignore='^/(dist|tests|build)'",
+    "package": "electron-packager . Sillon --platform=darwin --arch=arm64 --out=dist --overwrite --no-asar --extend-info=build/extend-info.plist --ignore='^/(dist|tests|build)' && codesign --force --deep --sign - dist/Sillon-darwin-arm64/Sillon.app",
     "mcp": "node src/mcp/bridge.mjs"
   },
   "license": "MIT",

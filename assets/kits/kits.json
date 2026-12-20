@@ -1,0 +1,206 @@
+[
+  {
+    "id": "velours",
+    "name": "Velours",
+    "style": "House",
+    "description": "Rond et chaud : kick moelleux, clap large, charleys soyeux, percussions organiques et un accord à plaquer.",
+    "sounds": [
+      {
+        "name": "Kick",
+        "file": "01 Kick.wav",
+        "seconds": 0.5
+      },
+      {
+        "name": "Clap",
+        "file": "02 Clap.wav",
+        "seconds": 0.5
+      },
+      {
+        "name": "Hat fermé",
+        "file": "03 Hat fermé.wav",
+        "seconds": 0.09
+      },
+      {
+        "name": "Hat ouvert",
+        "file": "04 Hat ouvert.wav",
+        "seconds": 0.5
+      },
+      {
+        "name": "Shaker",
+        "file": "05 Shaker.wav",
+        "seconds": 0.17
+      },
+      {
+        "name": "Rim",
+        "file": "06 Rim.wav",
+        "seconds": 0.12
+      },
+      {
+        "name": "Conga",
+        "file": "07 Conga.wav",
+        "seconds": 0.35
+      },
+      {
+        "name": "Accord",
+        "file": "08 Accord.wav",
+        "seconds": 0.9,
+        "melodic": true,
+        "rootNote": 60
+      }
+    ]
+  },
+  {
+    "id": "beton",
+    "name": "Béton",
+    "style": "Techno",
+    "description": "Dur et industriel : kick saturé, grondement de sub, charleys métalliques, ride froide et un zap.",
+    "sounds": [
+      {
+        "name": "Kick",
+        "file": "01 Kick.wav",
+        "seconds": 0.6
+      },
+      {
+        "name": "Rumble",
+        "file": "02 Rumble.wav",
+        "seconds": 0.45
+      },
+      {
+        "name": "Clap",
+        "file": "03 Clap.wav",
+        "seconds": 0.3
+      },
+      {
+        "name": "Hat fermé",
+        "file": "04 Hat fermé.wav",
+        "seconds": 0.07
+      },
+      {
+        "name": "Hat ouvert",
+        "file": "05 Hat ouvert.wav",
+        "seconds": 0.4
+      },
+      {
+        "name": "Ride",
+        "file": "06 Ride.wav",
+        "seconds": 1.1
+      },
+      {
+        "name": "Tom",
+        "file": "07 Tom.wav",
+        "seconds": 0.55
+      },
+      {
+        "name": "Zap",
+        "file": "08 Zap.wav",
+        "seconds": 0.18
+      }
+    ]
+  },
+  {
+    "id": "minuit",
+    "name": "Minuit",
+    "style": "Trap",
+    "description": "Sombre et tranchant : kick court, 808 longue et saturée, snare qui claque, charleys nets, cloche et crash.",
+    "sounds": [
+      {
+        "name": "Kick",
+        "file": "01 Kick.wav",
+        "seconds": 0.32
+      },
+      {
+        "name": "808",
+        "file": "02 808.wav",
+        "seconds": 2.4,
+        "melodic": true,
+        "rootNote": 36,
+        "oneShot": false,
+        "release": 0.12
+      },
+      {
+        "name": "Snare",
+        "file": "03 Snare.wav",
+        "seconds": 0.35
+      },
+      {
+        "name": "Clap",
+        "file": "04 Clap.wav",
+        "seconds": 0.4
+      },
+      {
+        "name": "Hat fermé",
+        "file": "05 Hat fermé.wav",
+        "seconds": 0.06
+      },
+      {
+        "name": "Hat ouvert",
+        "file": "06 Hat ouvert.wav",
+        "seconds": 0.45
+      },
+      {
+        "name": "Rim",
+        "file": "07 Rim.wav",
+        "seconds": 0.12
+      },
+      {
+        "name": "Cloche",
+        "file": "08 Cloche.wav",
+        "seconds": 0.7,
+        "melodic": true,
+        "rootNote": 84
+      },
+      {
+        "name": "Crash",
+        "file": "09 Crash.wav",
+        "seconds": 2.2
+      }
+    ]
+  },
+  {
+    "id": "poussiere",
+    "name": "Poussière",
+    "style": "Rap boom-bap",
+    "description": "Grain de vieille machine : kick sourd, snare épaisse, charleys feutrés et une basse ronde.",
+    "sounds": [
+      {
+        "name": "Kick",
+        "file": "01 Kick.wav",
+        "seconds": 0.4
+      },
+      {
+        "name": "Snare",
+        "file": "02 Snare.wav",
+        "seconds": 0.42
+      },
+      {
+        "name": "Hat fermé",
+        "file": "03 Hat fermé.wav",
+        "seconds": 0.08
+      },
+      {
+        "name": "Hat ouvert",
+        "file": "04 Hat ouvert.wav",
+        "seconds": 0.38
+      },
+      {
+        "name": "Rim",
+        "file": "05 Rim.wav",
+        "seconds": 0.12
+      },
+      {
+        "name": "Shaker",
+        "file": "06 Shaker.wav",
+        "seconds": 0.15
+      },
+      {
+        "name": "Basse",
+        "file": "07 Basse.wav",
+        "seconds": 1.6,
+        "melodic": true,
+        "rootNote": 36,
+        "oneShot": false,
+        "release": 0.1
+      }
+    ]
+  }
+]

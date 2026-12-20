@@ -1,0 +1,30 @@
+{
+  "name": "sillon",
+  "productName": "Sillon",
+  "version": "0.1.0",
+  "description": "Studio de création musicale, à la main ou piloté par Claude (clé API ou connecteur MCP)",
+  "main": "main.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/*.test.js",
+    "package": "electron-packager . Sillon --platform=darwin --arch=arm64 --out=dist --overwrite --no-asar --extend-info=build/extend-info.plist --ignore='^/(dist|tests|build)'",
+    "mcp": "node src/mcp/bridge.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.2"
+  },
+  "keywords": [
+    "daw",
+    "music",
+    "electron",
+    "claude",
+    "mcp",
+    "web-audio"
+  ]
+}
